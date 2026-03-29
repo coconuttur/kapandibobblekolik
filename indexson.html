@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bobblekolik | Lig Kapandı</title>
+    <style>
+        :root {
+            --bg-color: #e8e1d1;
+            --text-dark: #2c2c2c;
+            --accent-red: #800000;
+            --card-bg: #fdfbf7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .closed-container {
+            background: var(--card-bg);
+            padding: 50px 30px;
+            border-radius: 32px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border: 1px solid rgba(128, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            border-bottom: 8px solid var(--accent-red);
+        }
+
+        .emoji {
+            font-size: 80px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h1 {
+            color: var(--accent-red);
+            font-size: 36px;
+            font-weight: 900;
+            margin: 0 0 15px 0;
+            letter-spacing: -1px;
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: 600;
+            color: #666;
+            margin: 0;
+        }
+
+        .brand {
+            margin-top: 30px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: var(--text-dark);
+            opacity: 0.5;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="closed-container">
+        <span class="emoji">😔</span>
+        <h1>LİG KAPANDI</h1>
+        <p>Yeni sezonda görüşmek üzere...</p>
+        
+        <div class="brand">BOBBLEKOLİK</div>
+    </div>
+
+</body>
+</html>
